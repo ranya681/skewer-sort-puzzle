@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-game-green: #dcfce7;
+  --color-game-brown: #78350f;
+  --color-game-cream: #fef3c7;
+}
